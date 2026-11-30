@@ -1,0 +1,21 @@
+name: Labo 10 - Opdracht 1
+
+on: push
+
+jobs:
+  toon-info:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Haal de code op 
+        uses: actions/checkout@v4
+
+      - name: Toon systeeminformatie en werkmap
+      - run: |
+          echo "=== Hostname ==="
+          hostname
+          echo "=== Gebruiker ==="
+          whoami
+          echo "=== Besturingssysteem ==="
+          uname -a
+          echo "=== Inhoud van de werkmap ==="
+          ls -la
