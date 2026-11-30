@@ -9,13 +9,14 @@ jobs:
       - name: Haal de code op 
         uses: actions/checkout@v4
 
-      - name: Toon systeeminformatie en werkmap
-        run: |
-          echo "=== Hostname ==="
-          hostname
-          echo "=== Gebruiker ==="
-          whoami
-          echo "=== Besturingssysteem ==="
-          uname -a
-          echo "=== Inhoud van de werkmap ==="
-          ls -la
+      - name: Hostname
+        run: hostname
+
+      - name: Gebruiker
+        run: whoami
+
+      - name: Besturingssysteem
+        run: uname -a
+
+      - name: Werkmap 
+        run: ls -la
